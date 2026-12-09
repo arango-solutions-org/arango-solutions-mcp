@@ -723,13 +723,13 @@ The suite is organized into three tiers based on what infrastructure they need:
 | Package | Version | Purpose |
 |---------|---------|---------|
 | `python` | ^3.11 | Language runtime |
-| `python-arango` | ^8.3.7 | ArangoDB Python driver |
+| `python-arango` | ^8.3.8 | ArangoDB Python driver |
 | `mcp` | ^2.3 | Model Context Protocol SDK (2.x `MCPServer`) |
 | `pydantic` | ^2.14 | Data validation and serialization |
 | `pydantic-settings` | ^2.16 | Environment-based configuration |
 | `anyio` | ^4.16 | Async I/O compatibility |
-| `starlette`, `uvicorn` | >=1.10, >=0.54 | ASGI application and HTTP server for the HTTP transports |
-| `httpx` | ^0.28 | OIDC/JWKS and embedding HTTP client |
+| `starlette`, `uvicorn` | >=1.10, >=0.55 | ASGI application and HTTP server for the HTTP transports |
+| `httpx` | ^0.29 | OIDC/JWKS and embedding HTTP client |
 | `pyjwt[crypto]` | ^2.15.1 | Asymmetric OIDC access-token verification |
 | `prometheus-client` | ^0.26 | Bounded-cardinality metrics and ASGI exposition |
 | `opentelemetry-api`, `opentelemetry-sdk`, `opentelemetry-exporter-otlp-proto-http` | ^1.45.2 | Trace API, SDK, and OTLP/HTTP export |
@@ -742,7 +742,7 @@ The suite is organized into three tiers based on what infrastructure they need:
 | `pytest` | ^9.2 | Test framework |
 | `pytest-asyncio` | ^1.5 | Async test support |
 | `pytest-timeout` | ^2.2 | Test timeout enforcement |
-| `black` | ^26.10 | Legacy compatibility formatter; CI uses Ruff |
+| `black` | ^26.12 | Legacy compatibility formatter; CI uses Ruff |
 | `isort` | ^9.0 | Legacy compatibility import sorter; CI uses Ruff |
 | `mypy` | ^2.4 | Static type checker |
 | `ruff` | ^0.17 | Fast linter and formatter |
