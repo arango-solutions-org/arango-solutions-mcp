@@ -134,7 +134,7 @@ jobs:
           .release-venv/bin/pip install --disable-pip-version-check dist/*.whl
 
       - name: Generate Python SBOM
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: .release-venv
           format: spdx-json
@@ -208,7 +208,7 @@ jobs:
           sbom: false
 
       - name: Generate container SBOM from published digest
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: ${{ env.IMAGE }}@${{ steps.build.outputs.digest }}
           format: spdx-json
@@ -230,7 +230,7 @@ jobs:
           sbom-path: container-sbom.spdx.json
           push-to-registry: true
 
-      - uses: sigstore/cosign-installer@v4.1.3
+      - uses: sigstore/cosign-installer@v4.1.4
 
       - name: Keyless-sign published digest
         env:
@@ -291,7 +291,7 @@ jobs:
           name: helm-chart
           path: chart-dist
 
-      - uses: sigstore/cosign-installer@v4.1.3
+      - uses: sigstore/cosign-installer@v4.1.4
 
       - name: Verify PyPI wheel and installed package
         env:
