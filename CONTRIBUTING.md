@@ -2,6 +2,21 @@
 
 Thank you for improving the ArangoDB MCP Server.
 
+## Contributor License Agreement
+
+Contributions from outside Arango are welcome. Before we can accept a pull request, you must
+have signed the applicable agreement:
+
+- [Individual Contributor License Agreement](https://arango.ai/contributor-license)
+- [Corporate Contributor License Agreement](https://arango.ai/corporate-cla), if you
+  contribute on behalf of your employer
+
+These are the same agreements as for ArangoDB itself. To sign, fill in and sign the
+agreement, then email a scan of it as a PDF to [cla@arangodb.com](mailto:cla@arangodb.com).
+The agreement itself lists the fax and postal alternatives. Sign before you open the pull
+request, and mention in the pull request that you have sent it. We cannot merge a pull
+request from a contributor who has not signed.
+
 ## Start with an issue
 
 Use [GitHub Issues](https://github.com/arango-solutions-org/arango-solutions-mcp/issues) for
